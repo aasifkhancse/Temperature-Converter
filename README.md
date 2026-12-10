@@ -84,6 +84,7 @@ This project is licensed under the MIT License.
 
 👨‍💻 Author
 ``` Aasif Khan ```
+
 GitHub: 
 ```
 https://github.com/aasifkhancse
